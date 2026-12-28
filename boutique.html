@@ -115,7 +115,7 @@
     "availableChannel": [
       {
         "@type": "ServiceChannel",
-        "name": "Monetico Online Asso – Cotisations",
+        "name": "Monetico Online Asso – Cotisations et dons",
         "serviceUrl": "https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/cotisations"
       },
       {
@@ -129,7 +129,7 @@
     {
       "@type": "RegisterAction",
       "target": "https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/cotisations",
-      "name": "Régler une cotisation"
+      "name": "Régler une cotisation ou effectuer un don"
     },
     {
       "@type": "BuyAction",
@@ -751,6 +751,11 @@ iframe{
 .payment-btn:focus-visible{outline:2px solid #fff;outline-offset:3px;}
 @media(max-width:640px){.payment-options{grid-template-columns:1fr;}.bank-card{max-height:none;overflow:hidden;}.payment-btn{width:100%;}.main{padding-bottom:14px;}}
 
+.contribution-poster{width:100%;margin:auto 0;}
+.modal-info{flex-shrink:0;}
+.modal-header{flex-shrink:0;}
+.modal iframe{min-height:0;}
+.payment-option{min-width:0;}
 </style>
 </head>
 
@@ -775,19 +780,21 @@ iframe{
       </p>
 
       <p class="security-note" id="securityNote">
-        Les règlements sont effectués sur la plateforme bancaire Monetico Online Asso. Chaque bouton ouvre la page de paiement correspondante dans un nouvel onglet.
+        Les règlements sont effectués sur la plateforme bancaire Monetico Online Asso. En partenariat avec le <strong>Crédit Mutuel du Bas Chablais</strong>, notre Ordre bénéficie de moyens de paiement permettant de gérer les cotisations, les dons et les réservations, ainsi que de comptabiliser les places réservées aux événements. Chaque bouton ouvre un espace bancaire intégré à notre site.
       </p>
 
       <div class="payment-options" id="paymentOptions">
         <section class="payment-option" aria-labelledby="cotisationTitle">
-          <h2 id="cotisationTitle">Cotisations</h2>
-          <a class="action-btn payment-btn" href="https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/cotisations" target="_blank" rel="noopener noreferrer external" data-payment="true">Régler ma cotisation</a>
+          <h2 id="cotisationTitle">Cotisations et dons</h2>
+          <img class="event-poster contribution-poster" src="cotise.png" alt="Cotisations et dons – Soutenir la vie et les missions de notre Ordre" decoding="async">
+          <p>Réglez votre cotisation ou effectuez un don de soutien à notre association.</p>
+          <a class="action-btn payment-btn" href="https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/cotisations" target="_blank" rel="noopener noreferrer external" data-payment="true">Cotisations et dons</a>
         </section>
         <section class="payment-option" aria-labelledby="chapitreTitle">
           <h2 id="chapitreTitle">Chapitre templier</h2>
           <p>Samedi 30 janvier 2027 · Armoy</p>
           <img class="event-poster" src="affiche-30012027.jpeg" alt="Affiche du Chapitre templier et de la célébration solennelle du 30 janvier 2027 à L’Écho des Montagnes, Armoy" loading="lazy" decoding="async">
-          <p>Cérémonies ouvertes au public – Entrée libre.<br>Repas fraternel : <strong>45 € par personne</strong>, tout compris. Menu enfant prévu.</p>
+          <p>Participation sur réservation. Le règlement du repas valide la réservation et permet de comptabiliser les places.<br>Repas fraternel : <strong>45 € par personne</strong>, tout compris. Menu enfant prévu.</p>
           <a class="action-btn payment-btn" href="https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/chapitre-templier-du-30-janvier-2027" target="_blank" rel="noopener noreferrer external" data-payment="true">Réserver et régler mon repas</a>
         </section>
       </div>
@@ -818,12 +825,74 @@ iframe{
   </footer>
 </div>
 
+<div class="modal-bg" id="modal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Page bancaire sécurisée">
+    <div class="modal-header">
+      <img src="banque.jpg" alt="Banque">
+      <button class="back-btn" type="button" id="closeModalBtn">Retour au site</button>
+      <a class="menu-dot" href="menu.html" title="Menu" aria-label="Menu" data-store-return="true">⋯</a>
+    </div>
+
+    <div class="modal-info">
+      Si l’affichage sécurisé ne fonctionne pas correctement,
+      <a id="bankFallback" href="https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/cotisations" target="_blank" rel="noopener noreferrer external">
+        ouvrez la page bancaire sécurisée dans un nouvel onglet
+      </a>.
+    </div>
+
+    <iframe
+      id="bankFrame"
+      title="Paiement sécurisé Monetico Online Asso – Ordre Sacré des Neuf Templiers de Jérusalem"
+      referrerpolicy="strict-origin-when-cross-origin"
+      loading="eager"
+      allow="payment *"
+    ></iframe>
+
+    <footer class="footer">
+      © OSD9TDJ Association Loi 1901 ·
+      <a href="cookies.html">cookies</a> ·
+      <a href="mentions.html">mentions légales</a>
+    </footer>
+  </div>
+</div>
+
 <script>
 (function(){
   "use strict";
   const STORAGE_PREV = "osd_prev_page";
   const STORAGE_OPENED = "osd_bank_opened_once";
   const STORAGE_DATE = "osd_bank_last_open_date";
+  const modal = document.getElementById("modal");
+  const frame = document.getElementById("bankFrame");
+  const fallback = document.getElementById("bankFallback");
+  const closeBtn = document.getElementById("closeModalBtn");
+  const background = [document.querySelector(".viewport"), document.querySelector("body > .menu-dot")];
+  let lastFocused = null;
+  function openModal(url){
+    const buttons = Array.from(document.querySelectorAll(".payment-btn"));
+    const selected = buttons.find(button => button.href === url);
+    if(!selected){ if(buttons[0]) buttons[0].focus(); return; }
+    lastFocused = selected;
+    fallback.href = selected.href;
+    frame.title = "Paiement sécurisé Monetico – " + selected.textContent.trim();
+    modal.classList.add("is-open");
+    modal.setAttribute("aria-hidden","false");
+    closeBtn.focus();
+    background.forEach(el => {if(el) el.inert = true;});
+    frame.src = selected.href;
+  }
+  function closeModal(){
+    if(!modal.classList.contains("is-open")) return;
+    background.forEach(el => {if(el) el.inert = false;});
+    if(lastFocused) lastFocused.focus();
+    modal.classList.remove("is-open");
+    modal.setAttribute("aria-hidden","true");
+    frame.src = "about:blank";
+  }
+  closeBtn.addEventListener("click",closeModal);
+  document.addEventListener("keydown",function(e){
+    if(e.key === "Escape" && modal.classList.contains("is-open")){e.preventDefault();closeModal();}
+  });
   function setSession(key,value){
     try{sessionStorage.setItem(key,value)}catch(e){}
   }
@@ -840,15 +909,12 @@ iframe{
       rememberCurrentPage();
       setSession(STORAGE_OPENED,"true");
       setSession(STORAGE_DATE,new Date().toISOString());
+      if(!e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey && e.button === 0){e.preventDefault();openModal(link.href);}
     }
   },true);
   window.addEventListener("pagehide",rememberCurrentPage);
-  // Compatibility: former modal entry point now leads to the payment choices.
-  window.openModal = function(){
-    const button = document.querySelector(".payment-btn");
-    if(button) button.focus();
-  };
-  window.closeModal = function(){};
+  window.openModal = openModal;
+  window.closeModal = closeModal;
   rememberCurrentPage();
 })();
 </script>
