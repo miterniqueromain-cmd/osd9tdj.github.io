@@ -756,6 +756,80 @@ iframe{
 .modal-header{flex-shrink:0;}
 .modal iframe{min-height:0;}
 .payment-option{min-width:0;}
+/* ===================================================== */
+/* INSCRIPTION AUX CEREMONIES DU 30 JANVIER 2027          */
+/* ===================================================== */
+
+.inscription-ceremonies-2027 {
+    width:100%;
+    margin:4px 0;
+    padding:14px 10px;
+    border:1px solid #d4af37;
+    border-radius:12px;
+    background:rgba(0,0,0,.65);
+    text-align:center;
+}
+
+.inscription-ceremonies-2027 h3 {
+    margin:0 0 10px;
+    font-family:'Cinzel',serif;
+    font-size:1rem;
+    color:#ffe99a;
+    line-height:1.5;
+}
+
+.inscription-ceremonies-2027 p {
+    margin:8px 0;
+    color:var(--clair);
+    font-size:.88rem;
+    line-height:1.6;
+}
+
+.bouton-ceremonies-2027 {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    min-height:54px;
+    margin:12px 0 4px;
+    padding:12px 10px;
+    border:2px solid #ffe99a;
+    border-radius:10px;
+    background:linear-gradient(180deg,#ffe99a,#d4af37);
+    color:#171107;
+    font-family:'Cinzel',serif;
+    font-size:.95rem;
+    font-weight:700;
+    line-height:1.5;
+    text-align:center;
+    text-decoration:none;
+    white-space:normal;
+    box-shadow:0 0 18px rgba(212,175,55,.35);
+    transition:background .2s ease,box-shadow .2s ease;
+}
+
+.bouton-ceremonies-2027:hover {
+    background:#fff0b5;
+    color:#000;
+    box-shadow:0 0 24px rgba(212,175,55,.60);
+}
+
+.bouton-ceremonies-2027:focus-visible {
+    outline:3px solid #fff;
+    outline-offset:3px;
+}
+
+@media(max-width:640px) {
+
+    .bouton-ceremonies-2027 {
+        width:100%;
+        font-size:.88rem;
+        padding:14px 8px;
+    }
+
+}
+
+/* FIN INSCRIPTION AUX CEREMONIES 2027 */
 </style>
 </head>
 
@@ -793,6 +867,37 @@ iframe{
         <section class="payment-option" aria-labelledby="chapitreTitle">
           <h2 id="chapitreTitle">Chapitre templier</h2>
           <p>Samedi 30 janvier 2027 · Armoy</p>
+          <!-- INSCRIPTION AUX CEREMONIES DU 30 JANVIER 2027 -->
+
+<div class="inscription-ceremonies-2027">
+
+    <h3>✠ Inscription aux cérémonies ✠</h3>
+
+    <p>
+        La participation aux cérémonies est gratuite,
+        sur inscription préalable confirmée par
+        l’organisation et dans la limite des places disponibles.
+    </p>
+
+    <a class="bouton-ceremonies-2027"
+       href="contact.html#motif">
+        S’INSCRIRE AUX CÉRÉMONIES
+    </a>
+
+    <p>
+        Le règlement du repas fraternel ne vaut pas
+        inscription aux cérémonies.
+    </p>
+
+    <p>
+        Il est également possible de participer
+        uniquement au repas fraternel, sans assister
+        aux cérémonies.
+    </p>
+
+</div>
+
+<!-- FIN INSCRIPTION AUX CEREMONIES 2027 -->
           <img class="event-poster" src="affiche-30012027.jpeg" alt="Affiche du Chapitre templier et de la célébration solennelle du 30 janvier 2027 à L’Écho des Montagnes, Armoy" loading="lazy" decoding="async">
           <p>Participation sur réservation. Le règlement du repas valide la réservation et permet de comptabiliser les places.<br>Repas fraternel : <strong>45 € par personne</strong>, tout compris. Menu enfant prévu.</p>
           <a class="action-btn payment-btn" href="https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/chapitre-templier-du-30-janvier-2027" target="_blank" rel="noopener noreferrer external" data-payment="true">Réserver et régler mon repas</a>
