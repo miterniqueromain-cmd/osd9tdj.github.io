@@ -397,6 +397,87 @@
             .viewport-scroll{ inset:20px; }
             .tab{padding:9px 14px;font-size:0.86rem;}
         }
+        /* ===================================================== */
+/* INSCRIPTIONS - CHAPITRE TEMPLIER DU 30 JANVIER 2027   */
+/* ===================================================== */
+
+#inscription-chapitre-2027[hidden],
+#paiement-repas-2027[hidden] {
+    display: none !important;
+}
+
+#inscription-chapitre-2027 {
+    margin: 20px 0;
+    padding: 18px;
+    border: 1px solid rgba(214,167,40,0.65);
+    border-radius: 12px;
+    background: rgba(214,167,40,0.06);
+    text-align: left;
+}
+
+#inscription-chapitre-2027 h3 {
+    margin: 0 0 14px;
+    font-family: 'Cinzel', serif;
+    color: #ffe99a;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    text-align: center;
+}
+
+#inscription-chapitre-2027 p {
+    margin: 10px 0;
+    font-size: 0.92rem;
+    line-height: 1.65;
+}
+
+#inscription-chapitre-2027 input[type="number"] {
+    width: 100%;
+    padding: 9px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.22);
+    background: rgba(12,12,12,0.9);
+    color: var(--clair);
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+#paiement-repas-2027 {
+    margin-top: 20px;
+    padding: 16px;
+    border: 1px solid var(--or);
+    border-radius: 10px;
+    background: rgba(0,0,0,0.45);
+}
+
+.bouton-repas-2027 {
+    display: block;
+    width: 100%;
+    margin: 16px auto 8px;
+    padding: 13px 10px;
+    border: 1px solid #ffe99a;
+    border-radius: 8px;
+    background: linear-gradient(180deg,#ffe99a,#d6a728);
+    color: #171107;
+    font-family: 'Cinzel', serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.35);
+}
+
+.bouton-repas-2027:hover {
+    background: linear-gradient(180deg,#fff3bf,#edc44c);
+    color: #000;
+}
+
+.bouton-repas-2027:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+}
+
+/* FIN INSCRIPTIONS CHAPITRE 2027 */
     </style>
     <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
     <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
@@ -430,7 +511,7 @@
       <p>
           Ce formulaire est destiné à celles et ceux qui souhaitent être rappelés ou recontactés après avoir
           consulté nos pages <strong>« Qui nous sommes »</strong>, <strong>« Évènements »</strong>,
-          le <strong>Formulaire d’adhésion</strong> ou la <strong>future boutique en ligne</strong>, ou qui
+          le <strong>Formulaire d’adhésion</strong> ou la <strong>boutique en ligne</strong>, ou qui
           se posent des questions sur nos actions, la vie de l’Ordre, la présence éventuelle d’une
           Commanderie dans leur région, ou sur des situations particulières (financières, relations avec d’autres groupes, etc.).
           Votre demande sera transmise au Grand Maître, au trésorier ou à un membre mandaté,
@@ -442,7 +523,79 @@
           justificatifs, etc.), merci de les envoyer séparément à
           <strong>contact@osd9tdj.org</strong> en rappelant votre nom et le motif de votre demande.
       </p>
+<!-- INFORMATION INSCRIPTIONS 30 JANVIER 2027 -->
 
+<div style="
+    width:100%;
+    max-width:820px;
+    margin:18px auto 0;
+    padding:18px;
+    border:1px solid var(--or);
+    border-radius:12px;
+    background:rgba(214,167,40,0.07);
+">
+
+    <h2 style="
+        font-family:'Cinzel',serif;
+        color:#ffe99a;
+        font-size:1.15rem;
+        margin:0 0 12px;
+        line-height:1.5;
+    ">
+
+        Inscriptions ouvertes
+        <br>
+        Chapitre templier du 30 janvier 2027
+
+    </h2>
+
+    <p style="text-align:center;">
+
+        Cérémonies et célébration solennelle
+        <br>
+        Repas fraternel – Armoy, Haute-Savoie
+
+    </p>
+
+    <p>
+
+        Pour participer à cette rencontre, veuillez
+        renseigner le formulaire ci-dessous et sélectionner
+        votre mode de participation dans la rubrique
+        <strong>« III – Motif de votre demande ».</strong>
+
+    </p>
+
+    <p>
+
+        Vous pouvez participer aux cérémonies uniquement,
+        au repas fraternel uniquement ou à l’ensemble
+        de la journée.
+
+    </p>
+
+    <p class="note">
+
+        <strong>Attention :</strong> toute participation
+        au repas fraternel nécessite également un règlement
+        préalable depuis notre boutique en ligne.
+
+        La participation aux cérémonies est gratuite,
+        sur inscription préalable confirmée par
+        l’organisation.
+
+    </p>
+
+    <a class="bouton-repas-2027"
+       href="#motif">
+
+        S’inscrire au 30 janvier 2027
+
+    </a>
+
+</div>
+
+<!-- FIN INFORMATION INSCRIPTIONS 2027 -->
       <!-- FORMULAIRE – ENVOI VIA FORMSPREE -->
       <form action="https://formspree.io/f/xwpgwkld" method="POST">
           <!-- sujet pour l’email reçu -->
@@ -593,7 +746,26 @@
 
                   <option value="Questions sur un évènement (inscription, lieu, participation)">
                       Questions sur un évènement (inscription, lieu, participation)
-                  </option>
+                  </option> 
+                  <!-- INSCRIPTIONS CHAPITRE TEMPLIER 2027 -->
+
+<optgroup label="Chapitre templier – 30 janvier 2027">
+
+    <option value="Chapitre 30 janvier 2027 - Cérémonies uniquement">
+        30 janvier 2027 – Cérémonies uniquement
+    </option>
+
+    <option value="Chapitre 30 janvier 2027 - Cérémonies et repas">
+        30 janvier 2027 – Cérémonies et repas fraternel
+    </option>
+
+    <option value="Chapitre 30 janvier 2027 - Repas uniquement">
+        30 janvier 2027 – Repas fraternel uniquement
+    </option>
+
+</optgroup>
+
+<!-- FIN INSCRIPTIONS CHAPITRE TEMPLIER 2027 -->
                   <option value="Organisation d’un évènement ou intervention de l’Ordre">
                       Organisation d’un évènement ou intervention de l’Ordre
                   </option>
@@ -644,27 +816,240 @@
                       Autre demande spécifique (préciser dans le message)
                   </option>
               </select>
+<!-- ===================================================== -->
+<!-- FORMULAIRE SPECIFIQUE - CHAPITRE TEMPLIER 2027          -->
+<!-- ===================================================== -->
 
+<div id="inscription-chapitre-2027" hidden>
+
+    <h3>
+        Inscription au Chapitre templier
+        <br>
+        Samedi 30 janvier 2027
+    </h3>
+
+    <p style="text-align:center;">
+        Hôtel-Restaurant L’Écho des Montagnes
+        <br>
+        Armoy – Haute-Savoie
+    </p>
+
+    <p>
+        L’Ordre Sacré des Neuf Templiers de Jérusalem
+        et l’Église Hélios vous remercient de l’intérêt
+        que vous portez à cette rencontre chevaleresque,
+        spirituelle et fraternelle.
+    </p>
+
+    <!-- PARTICIPATION AUX CEREMONIES -->
+
+    <div id="participation-ceremonies-2027" hidden>
+
+        <p class="note">
+            La participation aux cérémonies est gratuite.
+            Toutefois, compte tenu du caractère solennel
+            des travaux capitulaires et des célébrations
+            religieuses, elle nécessite une inscription
+            préalable et une confirmation de l’organisation,
+            dans la limite des places disponibles.
+        </p>
+
+        <label for="nombre-ceremonies-2027">
+            Nombre de personnes assistant aux cérémonies :
+        </label>
+
+        <input type="number"
+               id="nombre-ceremonies-2027"
+               name="Nombre_participants_ceremonies_2027"
+               min="1"
+               step="1"
+               value="1"
+               disabled>
+
+    </div>
+
+    <!-- PARTICIPATION AU REPAS -->
+
+    <div id="paiement-repas-2027" hidden>
+
+        <h3>
+            Réservation du repas fraternel
+        </h3>
+
+        <p>
+            Le repas fraternel est proposé au tarif de
+            <strong>45 € par adulte, tout compris.</strong>
+            Un menu enfant est également prévu.
+        </p>
+
+        <p>
+            Les familles, amis et accompagnants sont
+            cordialement invités à partager ce moment
+            de convivialité, même s’ils ne participent
+            pas aux cérémonies.
+        </p>
+
+        <label for="nombre-adultes-2027">
+            Nombre de repas adultes :
+        </label>
+
+        <input type="number"
+               id="nombre-adultes-2027"
+               name="Nombre_repas_adultes_2027"
+               min="0"
+               step="1"
+               value="1"
+               disabled>
+
+        <label for="nombre-enfants-2027">
+            Nombre de menus enfants :
+        </label>
+
+        <input type="number"
+               id="nombre-enfants-2027"
+               name="Nombre_repas_enfants_2027"
+               min="0"
+               step="1"
+               value="0"
+               disabled>
+
+        <p class="note">
+            <strong>IMPORTANT – VALIDATION DE VOTRE REPAS</strong>
+            <br><br>
+
+            L’envoi de ce formulaire permet à l’organisation
+            de prendre connaissance de votre demande de
+            participation, mais ne constitue pas une
+            réservation définitive du repas.
+
+            <br><br>
+
+            Après avoir envoyé votre formulaire, vous devez
+            vous rendre dans notre boutique en ligne afin
+            de réserver et de régler les repas correspondant
+            au nombre de personnes inscrites.
+
+            <br><br>
+
+            Seul le règlement effectif du repas valide
+            sa réservation.
+        </p>
+
+        <p>
+            Les règlements sont effectués sur la plateforme
+            bancaire sécurisée Monetico, mise à disposition
+            dans le cadre de notre partenariat avec
+            le Crédit Mutuel du Bas Chablais.
+        </p>
+
+        <a class="bouton-repas-2027"
+           href="boutique.html"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Accéder à la boutique en ligne
+            <br>
+            Réserver et régler mes repas
+
+        </a>
+
+        <p style="font-size:0.82rem;text-align:center;">
+            La boutique s’ouvre dans un nouvel onglet
+            afin de conserver votre formulaire de contact.
+        </p>
+
+        <p class="note">
+            Le règlement du repas ne vaut pas confirmation
+            d’inscription aux cérémonies.
+            Ces deux démarches sont indépendantes.
+        </p>
+
+    </div>
+
+    <!-- IDENTITE DES PARTICIPANTS -->
+
+    <label for="participants-2027">
+        Nom et prénom des participants et répartition
+        de leur participation :
+    </label>
+
+    <textarea id="participants-2027"
+              name="Liste_participants_2027"
+              placeholder="Exemple : Jean Dupont – cérémonies et repas ; Marie Dupont – repas uniquement."
+              disabled></textarea>
+
+    <p style="font-size:0.85rem;">
+        Merci de préciser les éventuelles allergies,
+        contraintes alimentaires ou demandes particulières
+        dans le champ « Votre message » ci-dessous.
+    </p>
+
+    <p class="note">
+        Les participants sont invités à respecter
+        le caractère solennel des cérémonies,
+        les traditions représentées ainsi que
+        la vie privée de chacun.
+
+        Nous vous remercions de votre compréhension
+        et nous réjouissons de partager avec vous
+        cette rencontre fraternelle.
+    </p>
+
+    <p style="text-align:center;">
+        <a href="activites.html#chapitre-30012027"
+           target="_blank"
+           rel="noopener noreferrer"
+           style="color:#ffe99a;">
+
+            Consulter le programme complet de la journée
+
+        </a>
+    </p>
+
+</div>
+
+<!-- FIN FORMULAIRE SPECIFIQUE CHAPITRE TEMPLIER 2027 -->
               <label for="message">Votre message (précisions, contexte, questions) :</label>
               <textarea id="message" name="Message" required></textarea>
           </fieldset>
 
-          <!-- IV – Consentement -->
-          <fieldset>
-              <legend>IV – Consentement</legend>
+        <!-- IV – Consentement -->
+<fieldset>
 
-              <p class="note">
-                  Les informations transmises via ce formulaire sont utilisées uniquement pour traiter
-                  votre demande de contact et, le cas échéant, organiser un rappel par un membre de
-                  l’O.S.D.9.T.D.J. Elles ne sont jamais cédées à des tiers et peuvent être rectifiées
-                  ou supprimées sur simple demande, conformément au RGPD.
-              </p>
+    <legend>IV – Consentement</legend>
 
-              <label style="font-size:0.9rem;text-align:left;">
-                  <input type="checkbox" name="RGPD_consentement" required>
-                  J’autorise l’O.S.D.9.T.D.J. à utiliser ces informations pour me recontacter dans le cadre de ma demande.
-              </label>
-          </fieldset>
+    <p class="note">
+
+        Les informations transmises via ce formulaire
+        sont utilisées pour traiter votre demande de contact,
+        organiser un éventuel rappel et, le cas échéant,
+        assurer la gestion de votre inscription aux
+        cérémonies, repas fraternels, évènements et
+        rencontres de l’O.S.D.9.T.D.J.
+
+        Elles sont traitées conformément à la réglementation
+        applicable en matière de protection des données
+        personnelles.
+
+        Vous pouvez exercer vos droits en nous contactant
+        à l’adresse contact@osd9tdj.org.
+
+    </p>
+
+    <label style="font-size:0.9rem;text-align:left;">
+
+        <input type="checkbox"
+               name="RGPD_consentement"
+               required>
+
+        J’autorise l’O.S.D.9.T.D.J. à utiliser les
+        informations transmises pour traiter ma demande,
+        me recontacter et, le cas échéant, gérer mon
+        inscription à un évènement.
+
+    </label>
+
+</fieldset>
 
           <div class="submit-zone">
               <button type="submit">Envoyer ma demande de contact</button>
@@ -733,6 +1118,127 @@
 })();
 </script>
 <!-- Google Translate (widget invisible) -->
+    <!-- ===================================================== -->
+<!-- SCRIPT - INSCRIPTIONS CHAPITRE TEMPLIER 2027           -->
+<!-- ===================================================== -->
+
+<script>
+(function () {
+
+    const motif = document.getElementById("motif");
+
+    const inscription =
+        document.getElementById("inscription-chapitre-2027");
+
+    const ceremonies =
+        document.getElementById("participation-ceremonies-2027");
+
+    const repas =
+        document.getElementById("paiement-repas-2027");
+
+    const nombreCeremonies =
+        document.getElementById("nombre-ceremonies-2027");
+
+    const nombreAdultes =
+        document.getElementById("nombre-adultes-2027");
+
+    const nombreEnfants =
+        document.getElementById("nombre-enfants-2027");
+
+    const participants =
+        document.getElementById("participants-2027");
+
+    const message =
+        document.getElementById("message");
+
+    if (!motif || !inscription || !ceremonies || !repas ||
+        !nombreCeremonies || !nombreAdultes ||
+        !nombreEnfants || !participants || !message) {
+        return;
+    }
+
+    function verifierRepas() {
+
+        const total =
+            Number(nombreAdultes.value || 0) +
+            Number(nombreEnfants.value || 0);
+
+        nombreAdultes.setCustomValidity(
+            !repas.hidden && total < 1
+            ? "Merci de sélectionner au moins un repas."
+            : ""
+        );
+    }
+
+    function actualiserInscription() {
+
+        const choix = motif.value;
+
+        const ceremoniesSeules =
+            choix === "Chapitre 30 janvier 2027 - Cérémonies uniquement";
+
+        const journeeComplete =
+            choix === "Chapitre 30 janvier 2027 - Cérémonies et repas";
+
+        const repasSeul =
+            choix === "Chapitre 30 janvier 2027 - Repas uniquement";
+
+        const evenement =
+            ceremoniesSeules || journeeComplete || repasSeul;
+
+        const avecCeremonies =
+            ceremoniesSeules || journeeComplete;
+
+        const avecRepas =
+            journeeComplete || repasSeul;
+
+        inscription.hidden = !evenement;
+        ceremonies.hidden = !avecCeremonies;
+        repas.hidden = !avecRepas;
+
+        nombreCeremonies.disabled = !avecCeremonies;
+        nombreCeremonies.required = avecCeremonies;
+
+        nombreAdultes.disabled = !avecRepas;
+        nombreAdultes.required = avecRepas;
+
+        nombreEnfants.disabled = !avecRepas;
+        nombreEnfants.required = avecRepas;
+
+        participants.disabled = !evenement;
+        participants.required = evenement;
+
+        message.required = !evenement;
+
+        if (evenement) {
+
+            message.placeholder =
+                "Allergies, contraintes alimentaires, " +
+                "précisions ou demandes particulières (facultatif).";
+
+        } else {
+
+            message.placeholder = "";
+
+        }
+
+        verifierRepas();
+
+    }
+
+    motif.addEventListener("change", actualiserInscription);
+
+    nombreAdultes.addEventListener("input", verifierRepas);
+    nombreEnfants.addEventListener("input", verifierRepas);
+
+    window.addEventListener("pageshow", actualiserInscription);
+
+    actualiserInscription();
+
+})();
+</script>
+
+<!-- FIN SCRIPT INSCRIPTIONS CHAPITRE TEMPLIER 2027 -->
 <div id="google_translate_element" style="display:none;"></div>
 
 <!-- Script commun site (audio + translate + mémoire + anti-bannière) -->
