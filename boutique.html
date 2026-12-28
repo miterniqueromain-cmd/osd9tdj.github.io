@@ -11,7 +11,7 @@
 <title>Boutique, dons, cotisations, adhésions, événements et paiement sécurisé – O.S.D.9.T.D.J.</title>
 
 <meta name="description" content="Page bancaire sécurisée officielle de l’Ordre Sacré des Neuf Templiers de Jérusalem : boutique ésotérique, ouvrages initiatiques, objets symboliques, réservations d’événements, places de conférences, cotisations, adhésions, participations, dons et soutiens à l’association O.S.D.9.T.D.J.">
-<meta name="keywords" content="Crédit Mutuel du Bas Chablais, soutien associations culturelles, mécénat associatif, accompagnement bancaire association, banque association loi 1901, paiement sécurisé association, OSD9TDJ, Ordre Sacré des Neuf Templiers de Jérusalem, boutique ésotérique, livres ésotériques, ouvrages initiatiques, ouvrages templiers, livres templiers, initiation, ésotérisme, spiritualité, tradition templière, objets ésotériques, objets symboliques, Nomad, articles ésotériques, billetterie événements, places événements, conférences ésotériques, événements initiatiques, événements templiers, séminaires initiatiques, cotisation association, cotisation adhérent, adhésion association, renouvellement adhésion, membre adhérent, don association, dons OSD9TDJ, soutien association loi 1901, participation financière, règlement sécurisé, paiement sécurisé, PayAsso, association loi 1901, patrimoine templier, culture initiatique, publications spirituelles, fraternité initiatique, ordre templier contemporain, boutique associative, caisse associative sécurisée">
+<meta name="keywords" content="Crédit Mutuel du Bas Chablais, soutien associations culturelles, mécénat associatif, accompagnement bancaire association, banque association loi 1901, paiement sécurisé association, OSD9TDJ, Ordre Sacré des Neuf Templiers de Jérusalem, boutique ésotérique, livres ésotériques, ouvrages initiatiques, ouvrages templiers, livres templiers, initiation, ésotérisme, spiritualité, tradition templière, objets ésotériques, objets symboliques, Nomad, articles ésotériques, billetterie événements, places événements, conférences ésotériques, événements initiatiques, événements templiers, séminaires initiatiques, cotisation association, cotisation adhérent, adhésion association, renouvellement adhésion, membre adhérent, don association, dons OSD9TDJ, soutien association loi 1901, participation financière, règlement sécurisé, paiement sécurisé, Monetico Online Asso, association loi 1901, patrimoine templier, culture initiatique, publications spirituelles, fraternité initiatique, ordre templier contemporain, boutique associative, caisse associative sécurisée">
 <meta name="author" content="Ordre Sacré des Neuf Templiers de Jérusalem – O.S.D.9.T.D.J.">
 <meta name="publisher" content="O.S.D.9.T.D.J. Association Loi 1901">
 <meta name="copyright" content="Ordre Sacré des Neuf Templiers de Jérusalem">
@@ -23,8 +23,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://www.payasso.fr" crossorigin>
-<link rel="dns-prefetch" href="//www.payasso.fr">
+<link rel="preconnect" href="https://www.monetico-online-asso.com" crossorigin>
+<link rel="dns-prefetch" href="//www.monetico-online-asso.com">
 <link rel="preload" as="image" href="drapeau-osd9tdj.PNG">
 <link rel="preload" as="image" href="banque.jpg">
 <link rel="preload" as="image" href="blason-osd9tdj.PNG">
@@ -112,27 +112,29 @@
       "name": "Ordre Sacré des Neuf Templiers de Jérusalem"
     },
     "areaServed": "FR",
-    "availableChannel": {
-      "@type": "ServiceChannel",
-      "name": "Plateforme bancaire sécurisée PayAsso",
-      "serviceUrl": "https://www.payasso.fr/ordre-sacre-templiers-jerusalem/paiement"
-    }
+    "availableChannel": [
+      {
+        "@type": "ServiceChannel",
+        "name": "Monetico Online Asso – Cotisations",
+        "serviceUrl": "https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/cotisations"
+      },
+      {
+        "@type": "ServiceChannel",
+        "name": "Monetico Online Asso – Chapitre du 30 janvier 2027",
+        "serviceUrl": "https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/chapitre-templier-du-30-janvier-2027"
+      }
+    ]
   },
   "potentialAction": [
     {
-      "@type": "BuyAction",
-      "target": "https://www.payasso.fr/ordre-sacre-templiers-jerusalem/paiement",
-      "name": "Acheter un ouvrage, un objet ou une place d’événement"
-    },
-    {
-      "@type": "DonateAction",
-      "target": "https://www.payasso.fr/ordre-sacre-templiers-jerusalem/paiement",
-      "name": "Faire un don à l’association"
-    },
-    {
       "@type": "RegisterAction",
-      "target": "https://www.payasso.fr/ordre-sacre-templiers-jerusalem/paiement",
-      "name": "Régler une adhésion, une cotisation ou un renouvellement"
+      "target": "https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/cotisations",
+      "name": "Régler une cotisation"
+    },
+    {
+      "@type": "BuyAction",
+      "target": "https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/chapitre-templier-du-30-janvier-2027",
+      "name": "Réserver et régler le repas fraternel du 30 janvier 2027"
     }
   ]
 }
@@ -175,25 +177,7 @@
 }
 </script>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "DonateAction",
-  "name": "Faire un don à l’O.S.D.9.T.D.J.",
-  "description": "Action permettant de soutenir l’Ordre Sacré des Neuf Templiers de Jérusalem par un don ou une contribution associative via la page bancaire sécurisée.",
-  "target": "https://www.payasso.fr/ordre-sacre-templiers-jerusalem/paiement",
-  "recipient": {
-    "@type": "Organization",
-    "name": "Ordre Sacré des Neuf Templiers de Jérusalem",
-    "alternateName": "O.S.D.9.T.D.J.",
-    "url": "https://osd9tdj.org/"
-  },
-  "instrument": {
-    "@type": "PaymentMethod",
-    "name": "Paiement bancaire sécurisé"
-  }
-}
-</script>
+
 
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
 
@@ -752,6 +736,21 @@ iframe{
     scroll-behavior:auto !important;
   }
 }
+
+/* Adaptation Monetico : styles limités aux choix de paiement. */
+.main{min-height:0;overflow:auto;justify-content:flex-start;}
+.bank-card{flex-shrink:0;margin:auto;max-height:none;}
+.footer{flex-shrink:0;}
+.payment-options{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px auto 0;}
+.payment-option{display:flex;flex-direction:column;align-items:center;gap:10px;padding:15px 12px;border:1px solid var(--or-line-soft);border-radius:16px;background:rgba(0,0,0,.22);}
+.payment-option h2{margin:0;color:var(--or);font-family:'Cinzel',serif;font-size:1.05rem;}
+.payment-option p{margin:0;color:var(--clair);font-size:.9rem;line-height:1.5;}
+.event-poster{display:block;width:min(100%,260px);height:auto;border-radius:6px;border:1px solid var(--or-line);}
+.payment-btn{margin-top:auto;min-height:46px;width:100%;background:linear-gradient(180deg,#f8df83,#d4af37);color:#211600;font-weight:700;border-color:#f8df83;line-height:1.35;}
+.payment-btn:hover{background:#ffe59a;color:#211600;}
+.payment-btn:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+@media(max-width:640px){.payment-options{grid-template-columns:1fr;}.bank-card{max-height:none;overflow:hidden;}.payment-btn{width:100%;}.main{padding-bottom:14px;}}
+
 </style>
 </head>
 
@@ -772,23 +771,28 @@ iframe{
       <h1 id="pageTitle">Boutique, événements, dons et paiement sécurisé</h1>
 
       <p class="lead" id="infoText">
-        Vous allez être dirigé vers la page sécurisée de notre partenaire bancaire afin d’accéder aux règlements liés aux ouvrages, publications, objets symboliques, places d’événements, cotisations, adhésions, renouvellements et dons de l’O.S.D.9.T.D.J.
+        Sélectionnez le règlement souhaité ci-dessous pour accéder directement à la page sécurisée correspondante de notre partenaire bancaire.
       </p>
 
       <p class="security-note" id="securityNote">
-        La transaction bancaire est opérée sur l’environnement sécurisé du partenaire de paiement. Cette page sert de passerelle officielle pour la boutique associative, la billetterie, les participations aux événements, les cotisations, les adhésions et les dons.
+        Les règlements sont effectués sur la plateforme bancaire Monetico Online Asso. Chaque bouton ouvre la page de paiement correspondante dans un nouvel onglet.
       </p>
 
-      <div class="spinner" id="spinner" aria-hidden="true"></div>
-      <div id="countdown" role="status" aria-live="polite">Ouverture sécurisée… 10</div>
-
+      <div class="payment-options" id="paymentOptions">
+        <section class="payment-option" aria-labelledby="cotisationTitle">
+          <h2 id="cotisationTitle">Cotisations</h2>
+          <a class="action-btn payment-btn" href="https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/cotisations" target="_blank" rel="noopener noreferrer external" data-payment="true">Régler ma cotisation</a>
+        </section>
+        <section class="payment-option" aria-labelledby="chapitreTitle">
+          <h2 id="chapitreTitle">Chapitre templier</h2>
+          <p>Samedi 30 janvier 2027 · Armoy</p>
+          <img class="event-poster" src="affiche-30012027.jpeg" alt="Affiche du Chapitre templier et de la célébration solennelle du 30 janvier 2027 à L’Écho des Montagnes, Armoy" loading="lazy" decoding="async">
+          <p>Cérémonies ouvertes au public – Entrée libre.<br>Repas fraternel : <strong>45 € par personne</strong>, tout compris. Menu enfant prévu.</p>
+          <a class="action-btn payment-btn" href="https://www.monetico-online-asso.com/ordre-sacre-templiers-jerusalem/chapitre-templier-du-30-janvier-2027" target="_blank" rel="noopener noreferrer external" data-payment="true">Réserver et régler mon repas</a>
+        </section>
+      </div>
       <div class="action-row">
-        <a href="#" id="returnBtn" class="action-btn" style="display:none">
-          Retourner à la page sécurisée
-        </a>
-        <a href="index.html" id="homeBtn" class="action-btn" style="display:none">
-          Retourner à l’accueil du site
-        </a>
+        <a href="index.html" id="homeBtn" class="action-btn">Retourner à l’accueil du site</a>
       </div>
     </section>
 
@@ -814,180 +818,38 @@ iframe{
   </footer>
 </div>
 
-<div class="modal-bg" id="modal" aria-hidden="true">
-  <div class="modal" role="dialog" aria-modal="true" aria-label="Page bancaire sécurisée">
-    <div class="modal-header">
-      <img src="banque.jpg" alt="Banque">
-      <button class="back-btn" type="button" id="closeModalBtn">Retour au site</button>
-      <a class="menu-dot" href="menu.html" title="Menu" aria-label="Menu" data-store-return="true">⋯</a>
-    </div>
-
-    <div class="modal-info">
-      Si l’affichage sécurisé ne fonctionne pas correctement,
-      <a href="https://www.payasso.fr/ordre-sacre-templiers-jerusalem/paiement" target="_blank" rel="noopener noreferrer external">
-        ouvrez la page bancaire sécurisée dans un nouvel onglet
-      </a>.
-    </div>
-
-    <iframe
-      id="bankFrame"
-      title="Paiement sécurisé PayAsso – Ordre Sacré des Neuf Templiers de Jérusalem"
-      referrerpolicy="strict-origin-when-cross-origin"
-      loading="eager"
-      allow="payment *; clipboard-read; clipboard-write"
-    ></iframe>
-
-    <footer class="footer">
-      © OSD9TDJ Association Loi 1901 ·
-      <a href="cookies.html">cookies</a> ·
-      <a href="mentions.html">mentions légales</a>
-    </footer>
-  </div>
-</div>
-
 <script>
 (function(){
   "use strict";
-
-  const BANK_URL = "https://www.payasso.fr/ordre-sacre-templiers-jerusalem/paiement";
   const STORAGE_PREV = "osd_prev_page";
   const STORAGE_OPENED = "osd_bank_opened_once";
   const STORAGE_DATE = "osd_bank_last_open_date";
-
-  let seconds = 10;
-  let timer = null;
-  let lastFocused = null;
-  let frameLoaded = false;
-
-  const modal = document.getElementById("modal");
-  const frame = document.getElementById("bankFrame");
-  const spinner = document.getElementById("spinner");
-  const countdown = document.getElementById("countdown");
-  const infoText = document.getElementById("infoText");
-  const securityNote = document.getElementById("securityNote");
-  const returnBtn = document.getElementById("returnBtn");
-  const homeBtn = document.getElementById("homeBtn");
-  const closeModalBtn = document.getElementById("closeModalBtn");
-
   function setSession(key,value){
     try{sessionStorage.setItem(key,value)}catch(e){}
   }
-
   function rememberCurrentPage(){
     if(location.pathname.endsWith("menu.html")) return;
     setSession(STORAGE_PREV, location.href);
   }
-
-  function stopTimer(){
-    if(timer){
-      clearInterval(timer);
-      timer = null;
-    }
-  }
-
-  function showReturnButtons(){
-    if(spinner) spinner.style.display = "none";
-    if(countdown) countdown.style.display = "none";
-    if(infoText) infoText.style.display = "none";
-    if(securityNote) securityNote.style.display = "none";
-    if(returnBtn) returnBtn.style.display = "inline-flex";
-    if(homeBtn) homeBtn.style.display = "inline-flex";
-  }
-
-  function openModal(){
-    stopTimer();
-    lastFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-
-    if(modal){
-      modal.classList.add("is-open");
-      modal.setAttribute("aria-hidden","false");
-    }
-
-    if(frame && !frameLoaded){
-      frame.src = BANK_URL;
-      frameLoaded = true;
-    }else if(frame && !frame.src){
-      frame.src = BANK_URL;
-    }
-
-    setSession(STORAGE_OPENED,"true");
-    setSession(STORAGE_DATE,new Date().toISOString());
-
-    if(closeModalBtn){
-      setTimeout(function(){
-        closeModalBtn.focus({preventScroll:true});
-      },50);
-    }
-  }
-
-  function closeModal(){
-    if(modal){
-      modal.classList.remove("is-open");
-      modal.setAttribute("aria-hidden","true");
-    }
-
-    if(frame){
-      frame.src = "";
-      frameLoaded = false;
-    }
-
-    showReturnButtons();
-
-    if(lastFocused && typeof lastFocused.focus === "function"){
-      setTimeout(function(){
-        lastFocused.focus({preventScroll:true});
-      },50);
-    }
-  }
-
-  function startCountdown(){
-    stopTimer();
-    if(countdown) countdown.textContent = "Ouverture sécurisée… " + seconds;
-
-    timer = setInterval(function(){
-      seconds--;
-      if(countdown) countdown.textContent = "Ouverture sécurisée… " + Math.max(seconds,0);
-      if(seconds <= 0) openModal();
-    },1000);
-  }
-
   document.addEventListener("click",function(e){
     const link = e.target && e.target.closest ? e.target.closest("a[href]") : null;
     if(!link) return;
-
     const href = link.getAttribute("href") || "";
-    if(link.dataset.storeReturn === "true" || href.includes("menu.html")){
+    if(link.dataset.storeReturn === "true" || href.includes("menu.html") || link.id === "homeBtn") rememberCurrentPage();
+    if(link.dataset.payment === "true"){
       rememberCurrentPage();
+      setSession(STORAGE_OPENED,"true");
+      setSession(STORAGE_DATE,new Date().toISOString());
     }
   },true);
-
-  document.addEventListener("keydown",function(e){
-    if(e.key === "Escape" && modal && modal.classList.contains("is-open")){
-      closeModal();
-    }
-  },true);
-
-  if(closeModalBtn) closeModalBtn.addEventListener("click",closeModal);
-
-  if(returnBtn){
-    returnBtn.addEventListener("click",function(e){
-      e.preventDefault();
-      openModal();
-    });
-  }
-
-  if(homeBtn) homeBtn.addEventListener("click",rememberCurrentPage);
-
-  window.addEventListener("pagehide",function(){
-    rememberCurrentPage();
-    stopTimer();
-  });
-
-  window.openModal = openModal;
-  window.closeModal = closeModal;
-
+  window.addEventListener("pagehide",rememberCurrentPage);
+  // Compatibility: former modal entry point now leads to the payment choices.
+  window.openModal = function(){
+    const button = document.querySelector(".payment-btn");
+    if(button) button.focus();
+  };
+  window.closeModal = function(){};
   rememberCurrentPage();
-  startCountdown();
 })();
 </script>
 
